@@ -1,0 +1,9 @@
+# Environment and secrets
+.env
+server/credentials.json
+
+# Dependencies
+node_modules
+
+# Old server
+server-old-nodejs
